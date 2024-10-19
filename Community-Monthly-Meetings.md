@@ -1,6 +1,4 @@
-# Meshcentral Community Monthly Meeting
-
-Welcome to the MeshCentral Monthly Community Meetings!
+**Welcome to the MeshCentral Monthly Community Meetings!**
 
 We plan to hold a monthly meeting for the Meshcentral community to discuss project updates, share ideas, and connect with fellow members. As an international community, we strive to find a time that works for the majority, spanning from Los Angeles to Tokyo. Below are the details for our recurring meeting.
 
