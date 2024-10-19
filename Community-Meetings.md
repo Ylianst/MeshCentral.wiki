@@ -1,10 +1,10 @@
-## Meshcentral Community Monthly Meeting
+# Meshcentral Community Monthly Meeting
 
 Welcome to the MeshCentral Monthly Community Meetings!
 
 We plan to hold a monthly meeting for the Meshcentral community to discuss project updates, share ideas, and connect with fellow members. As an international community, we strive to find a time that works for the majority, spanning from Los Angeles to Tokyo. Below are the details for our recurring meeting.
 
-### Meeting Schedule
+## Meeting Schedule
 
 - **Date**: Every 4th Thursday of each month.
 - **Time**: 14:00 UTC
@@ -39,22 +39,22 @@ For example, to check a meeting on **November 15, 2024, at 3:00 PM UTC**, change
   - `HH` is the hour in 24-hour format (UTC)
   - `MM` is the minutes
 
-### Meeting Link
+## Meeting Link
 
 Join the meeting via our **online conference platform** ([Jitsi](https://jitsi.coeus.ca/meshcentral-community-meeting)).
 
-### Agenda
+## Agenda
 
 1. Project updates and upcoming features
 2. Community contributions and feedback
 3. Open discussion and Q&A
 
-### Guidelines
+## Guidelines
 
 - **Time Zones**: We publish the meeting time in UTC to avoid any confusion related to Daylight Saving Time (DST) changes.
 - **Recordings**: If you are unable to attend due to time zone differences, we will record the sessions and find a way to make the recording available to everyone.
 
-### Few resources to get your started:
+## Few resources to get your started:
 
 - [Main Web Site](https://meshcentral.com/). Contains instructions, download links, documentation and tutorial videos.
 - [Twitter](https://twitter.com/meshcentral). For the very latest news and updates, this is where announcements are posted first.
