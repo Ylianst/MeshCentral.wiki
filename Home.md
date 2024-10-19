@@ -2,7 +2,7 @@
 
 MeshCentral is an open source, web-based, remote computer monitoring and management web site. It's completely free and you can install it to manage computers on a local network or over the Internet. Here are a few resources to get your started.
 
-* [Main Web Site](https://www.meshcommander.com/meshcentral2). Contains instructions, download links, documentation and tutorial videos.
+* [Main Web Site](https://meshcentral.com). Contains instructions, download links, documentation and tutorial videos.
 * [Twitter](https://twitter.com/meshcentral). For the very latest news and updates, this is where announcements are posted first.
 * [Blog](https://meshcentral2.blogspot.com/). Every few weeks, there is a post on the latest news and updates.
 * [GitHub Issues](https://github.com/Ylianst/MeshCentral/issues). This is where you post bug reports, feature requests and help others.
