@@ -44,8 +44,15 @@ Join the meeting via our **online conference platform** ([Jitsi](https://jitsi.c
 ## Agenda
 
 1. Project updates and upcoming features
-2. Community contributions and feedback. Review stalled PRs: https://github.com/Ylianst/MeshCentral/pulls
-3. Open discussion and Q&A
+2. Community contributions and feedback.
+3. Discuss stalled PRs (if author is present): 
+* https://github.com/Ylianst/MeshCentral/pulls
+* https://github.com/Ylianst/MeshAgent/pulls
+* https://github.com/Ylianst/MeshCentralRouter/pulls
+* https://github.com/Ylianst/MeshCentralInstaller/pulls
+* https://github.com/Ylianst/MeshCentralAndroidAgent/pulls
+* https://github.com/Ylianst/MeshCentralAssistant/pulls
+4. Open discussion and Q&A
 
 ## Guidelines
 
