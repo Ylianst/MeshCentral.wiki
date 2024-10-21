@@ -44,7 +44,7 @@ Join the meeting via our **online conference platform** ([Jitsi](https://jitsi.c
 ## Agenda
 
 1. Project updates and upcoming features
-2. Community contributions and feedback
+2. Community contributions and feedback. Review stalled PRs: https://github.com/Ylianst/MeshCentral/pulls
 3. Open discussion and Q&A
 
 ## Guidelines
