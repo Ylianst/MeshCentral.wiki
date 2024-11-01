@@ -28,6 +28,8 @@ Here are the next 12 dates for the MeshCentral Monthly Community Meeting, each w
 
 Join the meeting via our **online conference platform** ([Jitsi](https://jitsi.coeus.ca/meshcentral-community-meeting)).
 
+Find videos of past meetings on our **community meeting playlist**: [MeshCentral Meeting Recordings](https://videos.evoludata.com/w/p/tUnLpw6z1LCASuATa7wnCo).
+
 ## Agenda
 
 1. Project updates and upcoming features
