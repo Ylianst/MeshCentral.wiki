@@ -9,33 +9,20 @@ We plan to hold a monthly meeting for the Meshcentral community to discuss proje
 
 **Please note:** Your local time might change due to daylight saving time (DST). The meeting time in **UTC remains fixed**. 
 
-Here are some local times for the meeting scheduled at **2:00 PM UTC**, which might change with DST:
+Here are the next 12 dates for the MeshCentral Monthly Community Meeting, each with a link to check the time in your local timezone.
 
-- Los Angeles: 7:00 AM (Pacific Daylight Time) / 6:00 AM (Pacific Standard Time)
-- New York: 10:00 AM (Eastern Daylight Time) / 9:00 AM (Eastern Standard Time)
-- London: 3:00 PM (British Summer Time) / 2:00 PM (Greenwich Mean Time)
-- Paris/Berlin: 4:00 PM (Central European Summer Time) / 3:00 PM (Central European Time)
-- Cape Town: 4:00 PM (South Africa Standard Time)
-- Tokyo: 11:00 PM (Japan Standard Time)
-- Mumbai: 7:30 PM (India Standard Time)
-
-Use the following link to check your local time for the meeting:
-
-[Check your local time](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20241031T1400).
-
-**Tip:** You can adjust the time and date in the URL above to align with future meetings or different time zones. Simply update the `iso` part of the URL.
-
-For example, to check a meeting on **November 15, 2024, at 3:00 PM UTC**, change the URL to:
-
-`https://www.timeanddate.com/worldclock/fixedtime.html?iso=20241115T1500`.
-
-- The format is `YYYYMMDDTHHMM`, where:
-  - `YYYY` is the year
-  - `MM` is the month
-  - `DD` is the day
-  - `T` stands for time
-  - `HH` is the hour in 24-hour format (UTC)
-  - `MM` is the minutes
+1. **November 28, 2024** — [Check local time](https://timee.io/20241128T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
+2. **December 26, 2024** — [Check local time](https://timee.io/20241226T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
+3. **January 23, 2025** — [Check local time](https://timee.io/20250123T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
+4. **February 27, 2025** — [Check local time](https://timee.io/20250227T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
+5. **March 27, 2025** — [Check local time](https://timee.io/20250327T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
+6. **April 24, 2025** — [Check local time](https://timee.io/20250424T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
+7. **May 22, 2025** — [Check local time](https://timee.io/20250522T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
+8. **June 26, 2025** — [Check local time](https://timee.io/20250626T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
+9. **July 24, 2025** — [Check local time](https://timee.io/20250724T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
+10. **August 28, 2025** — [Check local time](https://timee.io/20250828T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
+11. **September 25, 2025** — [Check local time](https://timee.io/20250925T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
+12. **October 23, 2025** — [Check local time](https://timee.io/20251023T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
 
 ## Meeting Link
 
