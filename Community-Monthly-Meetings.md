@@ -55,5 +55,6 @@ Find videos of past meetings on our **community meeting playlist**: [MeshCentral
 - [Blog](https://meshcentral2.blogspot.com/). Every few weeks, there is a post on the latest news and updates.
 - [GitHub Issues](https://github.com/Ylianst/MeshCentral/issues). This is where you post bug reports, feature requests and help others.
 - [Reddit MeshCentral](https://www.reddit.com/r/MeshCentral/). Latest discussions on MeshCentral related topics.
+- [LinkedIn](https://www.linkedin.com/groups/13067101/).  Also used for posts on the latest news and updates.
 
 We look forward to your participation and contributions!
