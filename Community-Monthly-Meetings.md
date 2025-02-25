@@ -11,18 +11,17 @@ We plan to hold a monthly meeting for the Meshcentral community to discuss proje
 
 Here are the next 12 dates for the MeshCentral Monthly Community Meeting, each with a link to check the time in your local timezone.
 
-1. **November 28, 2024** — [Check local time](https://timee.io/20241128T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
-2. **December 26, 2024** — [Check local time](https://timee.io/20241226T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
-3. **January 23, 2025** — [Check local time](https://timee.io/20250123T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
-4. **February 27, 2025** — [Check local time](https://timee.io/20250227T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
-5. **March 27, 2025** — [Check local time](https://timee.io/20250327T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
-6. **April 24, 2025** — [Check local time](https://timee.io/20250424T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
-7. **May 22, 2025** — [Check local time](https://timee.io/20250522T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
-8. **June 26, 2025** — [Check local time](https://timee.io/20250626T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
-9. **July 24, 2025** — [Check local time](https://timee.io/20250724T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
-10. **August 28, 2025** — [Check local time](https://timee.io/20250828T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
-11. **September 25, 2025** — [Check local time](https://timee.io/20250925T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
-12. **October 23, 2025** — [Check local time](https://timee.io/20251023T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
+1. **February 27, 2025** — [Check local time](https://timee.io/20250227T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
+2. **March 27, 2025** — [Check local time](https://timee.io/20250327T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
+3. **April 24, 2025** — [Check local time](https://timee.io/20250424T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
+4. **May 22, 2025** — [Check local time](https://timee.io/20250522T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
+5. **June 26, 2025** — [Check local time](https://timee.io/20250626T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
+6. **July 24, 2025** — [Check local time](https://timee.io/20250724T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
+7. **August 28, 2025** — [Check local time](https://timee.io/20250828T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
+8. **September 25, 2025** — [Check local time](https://timee.io/20250925T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
+9. **October 23, 2025** — [Check local time](https://timee.io/20251023T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
+
+**To add these to your calendar**, please download this [ICS file](https://github.com/Ndaboom/MeshCentral-Monthly-Community-Meeting/blob/6100d8e04489ac0eecb627eaa18f0af106d333dd/meshcentral_meetings.ics) (which will help you import this event series until January 2027 in your calendar).
 
 ## Meeting Link
 
