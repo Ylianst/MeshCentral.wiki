@@ -9,7 +9,7 @@ We plan to hold a monthly meeting for the Meshcentral community to discuss proje
 
 **Please note:** Your local time might change due to daylight saving time (DST). The meeting time in **UTC remains fixed**. 
 
-Here are the next 12 dates for the MeshCentral Monthly Community Meeting, each with a link to check the time in your local timezone.
+Here are the next 9 dates for the MeshCentral Monthly Community Meeting, each with a link to check the time in your local timezone.
 
 1. **February 27, 2025** — [Check local time](https://timee.io/20250227T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
 2. **March 27, 2025** — [Check local time](https://timee.io/20250327T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
