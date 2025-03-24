@@ -25,7 +25,7 @@ Here are the next 9 dates for the MeshCentral Monthly Community Meeting, each wi
 
 ## Meeting Link
 
-Join the meeting via our **online conference platform** at -> ([https://meet.evoludata.com/rooms/zm9-wx7-t07-xbu/join](https://meet.evoludata.com/rooms/zm9-wx7-t07-xbu/join)).
+Join the meeting via our **online conference platform** at -> [https://meet.evoludata.com/rooms/zm9-wx7-t07-xbu/join](https://meet.evoludata.com/rooms/zm9-wx7-t07-xbu/join).
 
 Find videos of past meetings on our **community meeting playlist**: [MeshCentral Meeting Recordings](https://videos.evoludata.com/w/p/tUnLpw6z1LCASuATa7wnCo).
 
