@@ -21,7 +21,7 @@ Here are the next 9 dates for the MeshCentral Monthly Community Meeting, each wi
 8. **September 25, 2025** — [Check local time](https://timee.io/20250925T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
 9. **October 23, 2025** — [Check local time](https://timee.io/20251023T1400?tl=MeshCentral%20Monthly%20Community%20Meeting)
 
-**To add these to your calendar**, please download this [ICS file](https://github.com/Ndaboom/MeshCentral-Monthly-Community-Meeting/blob/60fdae8e1ccf7107c4ed51603d45ab98b3a5a82e/meshcentral_meetings.ics) (which will help you import this event series until January 2027 in your calendar).
+**To add these to your calendar**, please download this [ICS file](https://github.com/Ndaboom/MeshCentral-Monthly-Community-Meeting/raw/refs/heads/main/meshcentral_meetings.ics) (which will help you import this event series until January 2027 in your calendar).
 
 ## Meeting Link
 
