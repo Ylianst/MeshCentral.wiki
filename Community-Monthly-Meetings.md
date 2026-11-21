@@ -56,7 +56,6 @@ Find videos of past meetings on our **community meeting playlist**: [MeshCentral
 ## Few resources to get your started:
 
 - [Main Web Site](https://meshcentral.com/). Contains instructions, download links, documentation and tutorial videos.
-- [Twitter](https://twitter.com/meshcentral). For the very latest news and updates, this is where announcements are posted first.
 - [Blog](https://meshcentral2.blogspot.com/). Every few weeks, there is a post on the latest news and updates.
 - [GitHub Issues](https://github.com/Ylianst/MeshCentral/issues). This is where you post bug reports, feature requests and help others.
 - [Reddit MeshCentral](https://www.reddit.com/r/MeshCentral/). Latest discussions on MeshCentral related topics.
